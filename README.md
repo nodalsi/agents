@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-agents.png" alt="The six Nodal agents as cards: Trace builds (opens after launch); Atlas finds, Hedge protects, Depth routes liquidity, Nexus conducts and Forge creates (all planned)." width="100%"></p>
+
 # The Nodal agents
 
 *Planned*
