@@ -8,8 +8,8 @@
 
 Six agents built on Nodal MCP, each an expert in its part. Nothing moves without you.
 
-- **Trace** builds a system from one sentence and runs it once you sign.
-- **Atlas** reads the market across 108 projects and hands opportunities to Trace.
+- **Trace Agent** builds a system from one sentence and runs it once you sign.
+- **Atlas** reads the market across 108 projects and hands opportunities to Trace Agent.
 - **Hedge** prepares hedges and neutral strategies to protect positions.
 - **Depth** manages liquidity across 59 trading venues.
 - **Nexus** conducts the whole team from one command.
