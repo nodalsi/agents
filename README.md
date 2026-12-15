@@ -2,18 +2,18 @@
 
 # The Nodal agents
 
-*Trace Agent: launching soon. The other agents: planned.*
+*Trace Agent: live. The other agents: planned.*
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
-Agents built on Nodal MCP, each an expert in its part. Nothing moves without you.
+Agents built on Nodal MCP, each an expert in its part and each arriving on its own. Nothing moves without you.
 
-- **Trace Agent** builds a system from one sentence and runs it once you sign. *Launching soon.*
-- **Atlas** reads the market and hands opportunities to Trace Agent. *Planned.*
+- **Trace Agent** builds a system from one sentence and runs it once you sign. *Live.* [Open Trace](https://nodaltrace.si/trace/app/)
+- **Atlas** reads the market and finds opportunities. *Planned.*
 - **Hedge** prepares hedges and neutral strategies to protect positions. *Planned.*
-- **Depth** finds the best route and manages liquidity. *Planned.*
+- **Depth** manages liquidity across 59 trading venues. *Planned.*
 - **Nexus** conducts the whole team from one command. *Planned.*
-- **Forge** creates new products on-chain. *Planned.*
+- **Forge** creates new things on-chain: pools, vaults with their own rules, structured products. *Planned.*
 
 Nodal Vault comes with them, with a benefit for $NODAL holders. Then the Open Agent Network: anyone can build agents on Nodal MCP. *Planned.*
 
