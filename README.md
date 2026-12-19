@@ -15,7 +15,7 @@ Agents built on Nodal MCP, each an expert in its part and each arriving on its o
 - **Nexus** conducts the whole team from one command. *Planned.*
 - **Forge** creates new things on-chain: pools, vaults with their own rules, structured products. *Planned.*
 
-Nodal Vault comes with them, with a benefit for $NODAL holders. Then the Open Agent Network: anyone can build agents on Nodal MCP. *Planned.*
+[Nodal Vault](https://github.com/nodalsi/vault) is live: earnings pay for your agent. Then the Open Agent Network: anyone can build agents on Nodal MCP. *Planned.*
 
 ---
 
